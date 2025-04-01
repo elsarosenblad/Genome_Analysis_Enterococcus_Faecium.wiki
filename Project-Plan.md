@@ -7,3 +7,9 @@ hej
 hej
 ### Type of data
 hej
+
+## Analyses and Software 
+
+## Time Frame
+
+## Data Management Plan
