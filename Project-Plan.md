@@ -28,10 +28,7 @@ The transposon sequencing is also done with Illumina and generates short read da
 Whole Genome Data is obtained by combining short read Illumina data and PacBio long read data. This data is used to get a reference genome. 
 
 
-## Analyses and Software 
-
-
-## Time Frame
+## Time Frame & Analyses & Software 
 <img width="959" alt="Screenshot 2025-04-02 at 10 15 05" src="https://github.com/user-attachments/assets/fc183563-c111-47c1-80ea-d9f7a73b1a7b" />
 
 
