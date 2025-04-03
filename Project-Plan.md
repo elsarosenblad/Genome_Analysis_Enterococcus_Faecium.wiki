@@ -29,7 +29,8 @@ Whole Genome Data is obtained by combining short read Illumina data and PacBio l
 
 
 ## Time Frame & Analyses & Software 
-<img width="959" alt="Screenshot 2025-04-02 at 10 15 05" src="https://github.com/user-attachments/assets/fc183563-c111-47c1-80ea-d9f7a73b1a7b" />
+<img width="962" alt="Screenshot 2025-04-03 at 11 28 29" src="https://github.com/user-attachments/assets/584c62d8-80de-4073-8b65-8c625173c733" />
+
 
 
 ## Data Management Plan
