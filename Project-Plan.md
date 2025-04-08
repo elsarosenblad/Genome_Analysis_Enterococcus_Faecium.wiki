@@ -11,7 +11,6 @@ for displaying pairwise comparisons between
 * Mapp the reads against reference genome and use differential expression identifying expression changes under different conditions and therefore genes that is necessary for Enterococcus faecium surviving.
 
 
-
 ### Type of sample
 The WGS data were obtained from the vancomycin resistant Enterococcus faecium strain E745. The WGS data consists of long reads from both PacBio and Nanopore platforms and Illumina short reads. Two types of RNA-seq data was also used. RNA was extracted from E. faecium E745 cultures grown under two conditions; rich medium (BHI) and human serum. The purpose of this is to capture the organism’s transcriptional response under different environmental conditions. Transposon mutant library was created and used for Tn-seq to identify genes essential for the bacteria growth in human serum.
 
@@ -25,12 +24,11 @@ The transcriptomic data is generated using Illumina, resulting in short read dat
 The transposon sequencing is also done with Illumina and generates short read data. The data is single-end sequences and is in FASTAQ format. This data will be used to figure out the transposon insertions sites in the DNA of the bacteria. 
 
 **Whole Genome Data**
-Whole Genome Data is obtained by combining short read Illumina data and PacBio long read data. This data is used to get a reference genome. 
+Whole Genome Data is obtained by combining short read Illumina data, Nanopore and PacBio long read data. This data is used to get a reference genome. 
 
 
 ## Time Frame & Analyses & Software 
-<img width="962" alt="Screenshot 2025-04-03 at 11 28 29" src="https://github.com/user-attachments/assets/584c62d8-80de-4073-8b65-8c625173c733" />
-
+<img width="959" alt="Screenshot 2025-04-08 at 09 15 35" src="https://github.com/user-attachments/assets/963c2b15-059f-48f6-80ad-7a8acee4b782" />
 
 
 ## Data Management Plan
