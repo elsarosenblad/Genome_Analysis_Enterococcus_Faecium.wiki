@@ -2,13 +2,13 @@
 This is the project plan for the project in the course Genome Analysis 1MB462. The aim of the project is to reproduce the results in the article "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum" by Zhang et al. published 2017.   
 ## Overview 
 ### Goals
-* Assembly the reference genome of the Enterococcus faecium using Pacbio long reads combined with Illumina short reads and Nanopore long reads.
-* Successfully evaluate the assembly by using both Quast and MUMmerplots.
+* Assemble the reference genome of the Enterococcus faecium using Pacbio long reads combined with Illumina short reads and Nanopore long reads.
+* Successfully evaluate both the assemblies using both Quast and MUMmerplots.
 * Annotate the assembled genome using Prokka. 
-* Using ACT to visually analyze and inspect annotations. another visualisation tool especially designed
-for displaying pairwise comparisons between
+* Using ACT to visually analyze and inspect annotations. Also perform comparison with a closely related reference genome. 
 * Preprocess and quality check the reads using Trimmomatic and FASTQC.
-* Mapp the reads against reference genome and use differential expression identifying expression changes under different conditions and therefore genes that is necessary for Enterococcus faecium surviving.
+* Map the RNA-seq reads against reference genome and perform read counting using HTSeq.
+* Perform differential expression analysis between rich medium and human serum using DESeq2. 
 
 
 ### Type of sample
@@ -28,7 +28,7 @@ Whole Genome Data is obtained by combining short read Illumina data and Nanopore
 
 
 ## Time Frame & Analyses & Software 
-<img width="959" alt="Screenshot 2025-04-08 at 09 15 35" src="https://github.com/user-attachments/assets/963c2b15-059f-48f6-80ad-7a8acee4b782" />
+<img width="865" alt="Screenshot 2025-04-09 at 12 38 47" src="https://github.com/user-attachments/assets/36d0704d-0c81-40d3-bb2b-813ee5e42583" />
 
 
 ## Data Management Plan
