@@ -1,5 +1,5 @@
 # Project Plan
-This is the project plan for the project in the course Genome Analysis 1MB462. The aim of the project is to reproduce the results in the article "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum" by Zhang et al. published 2017.   
+This is the project plan for the project in the course Genome Analysis 1MB462. The aim of the project is to reproduce the results in the article "RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum" by Zhang et al. published 2017. Enterococcus faecium is an cause of hospital aquired bloodstream infections. The study reveals genes essential for Enterococcus faecium's survival in human serum which is a key to understanding its pathogenicity and resistance.  
 ## Overview 
 ### Goals
 * Assemble the reference genome of the Enterococcus faecium using Pacbio long reads combined with Illumina short reads and Nanopore long reads.
