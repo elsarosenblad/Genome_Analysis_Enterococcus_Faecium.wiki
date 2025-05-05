@@ -14,7 +14,7 @@ Canu was used to assemble the Enterococcus faecium genome long Pacbio reads were
  `useGrid=false \`
  `-pacbio-raw $INPUT_READS`
 
-This was run using 4 cores.
+This was run using 4 cores. The assembled output are contigs in FASTA format.
 
 ### Illumina Reads Quality Control & Preprocessing
 
