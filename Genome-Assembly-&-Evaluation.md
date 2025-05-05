@@ -22,6 +22,8 @@ The goal was to determine the quality of the Illumina reads, perform trimming us
 <img width="400" alt="Screenshot 2025-05-05 at 12 20 18" src="https://github.com/user-attachments/assets/54f6a436-5937-46b1-a3ec-83718512c18b" />
 <img width="400" alt="Screenshot 2025-05-05 at 12 20 56" src="https://github.com/user-attachments/assets/e8bc35e2-556a-42d7-994f-2e4c5028244d" />
 
+Figure 1: The per base sequence quality report from FastQC for the forward and reverse reads respectivley.  
+
 
 
 ### Hybrid Assembly with SPAdes (Illumina + Nanopore)
